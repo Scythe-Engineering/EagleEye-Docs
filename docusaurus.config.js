@@ -152,8 +152,21 @@ const config = {
               },
             ],
           },
+          {
+            title: "Scythe Engineering",
+            items: [
+              {
+                label: "Website",
+                href: "https://scytheengineering.com",
+              },
+              {
+                label: "GitHub",
+                href: "https://github.com/Scythe-Engineering",
+              },
+            ],
+          },
         ],
-        copyright: `© ${new Date().getFullYear()} Scythe Engineering — EagleEye Vision System.`,
+        copyright: `© ${new Date().getFullYear()} <a href="https://scytheengineering.com">Scythe Engineering</a> — EagleEye Vision System.`,
       },
       prism: {
         theme: prismThemes.vsLight,
